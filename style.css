@@ -1,0 +1,26 @@
+.box {
+  width: 300px;
+  aspect-ratio: 1.5;
+  background:
+  radial-gradient(circle 30px at bottom left, transparent 98%, rgba(0,0,0,0.3) 99%) bottom left,
+  radial-gradient(circle 30px at bottom right, transparent 98%, rgba(0,0,0,0.3) 99%) bottom right;
+  background-size: 50% 50%;
+  background-repeat: no-repeat;
+}
+
+.container {
+  width: 500px;
+  height: 400px;
+  background: url(https://img.freepik.com/premium-photo/jesus-christ-ascending-heaven-amidst-bright-clouds-light-second-coming-resurrection_102916-815.jpg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
